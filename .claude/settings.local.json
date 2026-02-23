@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install -q langchain langchain-community pypdf chromadb sentence-transformers tiktoken)",
+      "Bash(conda run -n wsh pip install -q langchain langchain-community pypdf chromadb sentence-transformers tiktoken)",
+      "Bash(conda run -n wsh python 01_ingestion.py)",
+      "Bash(conda run -n wsh python 02_vector_db.py)",
+      "Bash(conda run -n wsh pip install -q faiss-cpu)",
+      "Bash(conda run -n wsh python 03_retriever.py)",
+      "Bash(conda run -n wsh python 04_llm_integration.py\\\\)",
+      "Bash(conda run -n wsh python 04_llm_integration.py)",
+      "Bash(ls -la /Users/apple/code/rag/*.py /Users/apple/code/rag/*.txt /Users/apple/code/rag/*.md /Users/apple/code/rag/*.ipynb)",
+      "Bash(git init)",
+      "Bash(git branch -m main)",
+      "Bash(git add .)",
+      "Bash(git rm --cached .claude/settings.local.json demo_chunks.txt)"
+    ]
+  }
+}
